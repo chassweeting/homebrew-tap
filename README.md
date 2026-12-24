@@ -8,7 +8,7 @@ Homebrew formulae by [@chassweeting](https://github.com/chassweeting).
 
 ```sh
 brew install chassweeting/tap/copilot-session-viewer
-session-tui
+copilot-sessions
 ```
 
 Homebrew builds it from source, and installs Rust to do so if you don't already have Homebrew's copy.
@@ -30,5 +30,4 @@ brew uninstall copilot-session-viewer
    curl -sL https://github.com/chassweeting/copilot-session-viewer/archive/refs/tags/v0.2.0.tar.gz | shasum -a 256
    ```
 
-4. Update `url` and `sha256` in `Formula/copilot-session-viewer.rb`, then push. The first version points to a commit, not a
-   tag, so also delete its `version` line when you switch; Homebrew reads the version from the tag.
+4. Update `url` and `sha256` in `Formula/copilot-session-viewer.rb`, then push.
